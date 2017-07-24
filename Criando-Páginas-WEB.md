@@ -62,9 +62,9 @@ O arquivo **index.html** deve possuir o seguinte conteúdo para "chamar" o scrip
 </html>
 ```
 
-## Usando uma Script Complementar
+## Usando um Script Complementar
 
-O script **ect.js** possui funções básicas para o uso na disciplina de Lógica de Programação. Neste tutorial você vai usar a função "escreva" foi implementada no **ect.js**
+O script **ect.js** possui funções básicas para o uso na disciplina de Lógica de Programação. Neste tutorial você vai chamar a função "escreva" que foi implementada no **ect.js**
 
 No arquivo **index.html** coloque o seguinte conteúdo: 
 ```html
