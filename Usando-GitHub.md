@@ -42,4 +42,6 @@ git clone https://github.com/seu_login/nome_repositorio.git nome_pasta
 
 ## Referências 
 
-
+* Tutorial Git no bitbucket, [https://www.atlassian.com](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud) 
+* Guias github, https://guides.github.com/  
+* Guia prático git, [http://rogerdudler.github.io](http://rogerdudler.github.io/git-guide/index.pt_BR.html)
