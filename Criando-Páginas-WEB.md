@@ -39,7 +39,7 @@ Usando o comando _alert_ na página web para criar a primeira página com JavaSc
 </html>
 ```
 Observe que para usar código java script foi necessário usar as tags `<script>  </script>`: 
-```javascript
+```html
 <script> alert("Olá Mundo!") </script>
 ```
 
@@ -63,5 +63,26 @@ O arquivo **index.html** deve possuir o seguinte conteúdo para "chamar" o scrip
 ```
 
 ## Usando uma Script Complementar
-O script "ect.js" possui funções básicas para o uso na disciplina de Lógica de Programação.  
-5. Adicionar o “ect.js” na página web, criar uma arquivo meu_codigo.js  e usar a função escreva neste novo arquivo
+
+O script **ect.js** possui funções básicas para o uso na disciplina de Lógica de Programação. Neste tutorial você vai usar a função "escreva" foi implementada no **ect.js**
+
+No arquivo **index.html** coloque o seguinte conteúdo: 
+```html
+<html>
+	<head>
+	  <meta charset="UTF-8">
+	  <script src="ect.js"></script>
+	  <script src="meu_codigo.js"></script>
+	</head>
+	<body>
+		Página WEB!
+	</body>
+</html>
+```
+
+No arquivo **meu_codigo.js** coloque o seguinte conteúdo: 
+```javascript
+escreva("Olá Mundo!"); 
+``` 
+  
+Observe que foi adicionado o script **ect.js** na página web (index.html) e no **meu_codigo.js** foi modificado para o uso da função escreva. 
