@@ -34,7 +34,7 @@ Conteúdo do arquivo **index.html**:
 
 Um exemplo completo pode ser baixado aqui:  [https://github.com/orivaldosantana](https://github.com/orivaldosantana/ECT2203LoP/blob/master/lab0/lab_processing_intro.zip).  
 
-## Referencias 
+## Referências 
 
 * Processing, https://processing.org/ 
 * p5.js, https://p5js.org/ 
