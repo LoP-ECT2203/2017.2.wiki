@@ -40,6 +40,10 @@ git clone https://github.com/seu_login/nome_repositorio.git nome_pasta
 
 * Caso você já tenha um repositório git no seu computador você pode usar o comando `git pull` para sincronizar o conteúdo do seu repositório com o conteúdo do repositório central. 
 
+## Criando uma Página Pública do Repositório 
+
+* Ver tutorial: https://github.com/LoP-ECT2203/2017.2/repositorio-git.pdf 
+
 ## Referências 
 
 * Tutorial Git no bitbucket, [https://www.atlassian.com](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud) 
