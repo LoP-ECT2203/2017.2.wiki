@@ -89,6 +89,7 @@ Observe que foi adicionado o script **ect.js** na página web (index.html) e no 
 
 ## Referências 
 
+* Exemplo para baixar e começar a resolver os exercícios, https://github.com/LoP-ECT2203/2017.2/blob/master/html/lab0/exemplo_4.zip 
 * Exemplos com os códigos vistos acima [https://github.com/LoP-ECT2203/2017.2/html/lab0](https://github.com/LoP-ECT2203/2017.2/tree/master/html/lab0) 
 * Código do _ect.js_ [https://github.com/LoP-ECT2203/2017.2](https://github.com/LoP-ECT2203/2017.2/tree/master/html/lab0/exemplo_4/ect.js)
 * Tutorial HTML, https://www.w3schools.com/html/default.asp 
